@@ -1,18 +1,20 @@
 # Resource ShippingTypes
 
-**Endpoints:**
+**Endpoint**
 
 ```Shell
 GET localhost:3000/api/v1/shipping-types
 ```
 
-**Example requests:**
+***
+
+**Example requests**
 
 ```Shell
 curl -X GET localhost:3000/api/v1/shipping-types
 ```
 
-**Example response:**
+**Example response**
 
 ```JSON
 {
