@@ -8,10 +8,12 @@
 GET /api/v1/orders/draft
 ```
 
+***
+
 **Example Request**
 
 ```
-curl -X GET localhost:3000/api/v1/orders/draft
+curl -X GET http://0.0.0.0:3000/api/v1/orders/draft
 ```
 
 **Example response**
@@ -83,6 +85,8 @@ POST /api/v1/orders
 |-------------|-----------|----------|
 | ticket_id   | string    | false    |
 | quantity    | string    | false    |
+
+***
 
 **Example request**
 
@@ -163,6 +167,8 @@ POST /api/v1/orders/check-out
 | Name        | Data Type | Optional |
 |-------------|-----------|----------|
 | id          | integer   | false    |
+
+***
 
 **Example request**
 
