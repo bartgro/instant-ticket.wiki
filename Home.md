@@ -1,1 +1,3 @@
-Welcome to the instant-ticket wiki!
+List of resources:
+
+- [Events](https://github.com/bartgro/instant-ticket/wiki/Events)
