@@ -1,12 +1,22 @@
 # Resource Events
 
-[Back to home](https://github.com/bartgro/instant-ticket/wiki)
+## Endpoints:
 
-**Endpoints:**
+**Query parameters:**
+
+| Name | Data Type | Optional |
+| ---- | --------- |----------|
+| from | Date      | true     |
+| to   | Date      | true     |
 
 ```Shell
-GET localhost:3000/api/v1/events
-GET localhost:3000/api/v1/events/{id}
+GET /api/v1/events
+```
+
+---
+
+```Shell
+GET /api/v1/events/{id}
 ```
 
 **Example requests:**
