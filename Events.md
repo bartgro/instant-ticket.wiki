@@ -6,7 +6,7 @@
 GET /api/v1/events
 ```
 
-**Query parameters:**
+**Query parameters**
 
 | Name | Data Type | Optional |
 | ---- | --------- |----------|
@@ -15,13 +15,13 @@ GET /api/v1/events
 
 ---
 
-**Example request:**
+**Example request**
 
 ```Shell
 curl -X GET localhost:3000/api/v1/events
 ```
 
-**Example response:**
+**Example response**
 
 ```JSON
 {
