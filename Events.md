@@ -2,16 +2,16 @@
 
 ## Endpoints:
 
+```Shell
+GET /api/v1/events
+```
+
 **Query parameters:**
 
 | Name | Data Type | Optional |
 | ---- | --------- |----------|
 | from | Date      | true     |
 | to   | Date      | true     |
-
-```Shell
-GET /api/v1/events
-```
 
 ---
 
