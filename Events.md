@@ -2,6 +2,8 @@
 
 ## Events index
 
+**Endpoint**
+
 ```Shell
 GET /api/v1/events
 ```
@@ -10,8 +12,8 @@ GET /api/v1/events
 
 | Name | Data Type | Optional |
 | ---- | --------- |----------|
-| from | Date      | true     |
-| to   | Date      | true     |
+| from | date      | true     |
+| to   | date      | true     |
 
 ---
 
