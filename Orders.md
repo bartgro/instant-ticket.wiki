@@ -1,6 +1,6 @@
 # Resources Orders
 
-## Orders draft
+## Order draft
 
 **Endpoint**
 
@@ -48,7 +48,7 @@ curl -X GET http://0.0.0.0:3000/api/v1/orders/draft
 }
 ```
 
-## Orders create
+## Order create
 
 **Endpoint**
 
