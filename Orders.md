@@ -182,22 +182,83 @@ curl -X POST \
 '
 ```
 
-**Example response**
+**Example responses**
+
+**200**
 
 ```JSON
 {
-  "order": {
-    "status": {
-      "code": 200,
-      "message": "Order confirmed"
-    },
-    "summary": {
-      "full_price": {
-        "amount": "62.46",
-        "currency": "EUR"
-      },
-      "href": "/api/v1/orders/pay"
-    }
-  }
+    "status": "success",
+    "code": 200,
+    "message": "Your order has been confirmed"
+}
+```
+
+**400**
+
+```JSON
+{
+    "status": "error",
+    "code": 400,
+    "message": "Something went wrong, please check your order and try again"
+}
+```
+
+**404**
+
+```JSON
+{
+    "status": "error",
+    "code": 404,
+    "message": "Not found"
+}
+```
+
+## Order pay
+
+```Shell
+POST /api/v1/orders/pay
+```
+
+**Parameters**
+
+| Name        | Data Type | Optional |
+|-------------|-----------|----------|
+| order_id    | integer   | false    |
+| token       | string    | false    |
+
+***
+
+**Example request**
+
+```Shell
+curl -X POST \
+  http://0.0.0.0:3000/api/v1/orders/pay \
+  -H 'Accept: application/json' \
+  -H 'Content-Type: application/json' \
+  -H 'cache-control: no-cache' \
+  -d '{ "order_id": 20, "token": "token" }
+'
+```
+
+**Example responses**
+
+**200**
+
+```JSON
+{
+    "status": "success",
+    "code": 200,
+    "message": "You wasted your money successfully"
+}
+```
+
+**404**
+
+```
+{
+    "status": "error",
+    "code": 404,
+    "message": "Not found"
 }
 ```
